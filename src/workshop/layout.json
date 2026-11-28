@@ -1,0 +1,242 @@
+{
+ "width": 320,
+ "height": 180,
+ "background": "assets/workshop/background.png",
+ "pane": {
+  "x": 61,
+  "y": 13,
+  "w": 50,
+  "h": 46
+ },
+ "screen": {
+  "x": 145,
+  "y": 55,
+  "w": 30,
+  "h": 17
+ },
+ "lampLight": {
+  "x": 192,
+  "y": 64
+ },
+ "mugSteam": {
+  "x": 211,
+  "y": 79
+ },
+ "boardLed": {
+  "x": 309,
+  "y": 84
+ },
+ "towerLed": {
+  "x": 200,
+  "y": 109
+ },
+ "bulbs": [
+  [
+   120,
+   11
+  ],
+  [
+   129,
+   13
+  ],
+  [
+   138,
+   13
+  ],
+  [
+   147,
+   13
+  ],
+  [
+   156,
+   11
+  ],
+  [
+   165,
+   10
+  ],
+  [
+   174,
+   10
+  ],
+  [
+   183,
+   11
+  ],
+  [
+   192,
+   13
+  ],
+  [
+   201,
+   13
+  ],
+  [
+   210,
+   13
+  ],
+  [
+   219,
+   11
+  ]
+ ],
+ "sprites": [
+  {
+   "id": "desk",
+   "src": "assets/workshop/desk.png",
+   "x": 115,
+   "y": 81,
+   "w": 102,
+   "h": 47,
+   "interactive": false
+  },
+  {
+   "id": "lamp",
+   "src": "assets/workshop/lamp.png",
+   "x": 187,
+   "y": 54,
+   "w": 22,
+   "h": 35,
+   "interactive": false
+  },
+  {
+   "id": "mug",
+   "src": "assets/workshop/mug.png",
+   "x": 208,
+   "y": 80,
+   "w": 9,
+   "h": 10,
+   "interactive": false
+  },
+  {
+   "id": "computer",
+   "src": "assets/workshop/computer.png",
+   "x": 135,
+   "y": 46,
+   "w": 52,
+   "h": 46,
+   "interactive": true
+  },
+  {
+   "id": "notebook",
+   "src": "assets/workshop/notebook.png",
+   "x": 118,
+   "y": 77,
+   "w": 28,
+   "h": 16,
+   "interactive": true
+  },
+  {
+   "id": "chair",
+   "src": "assets/workshop/chair.png",
+   "x": 148,
+   "y": 99,
+   "w": 30,
+   "h": 40,
+   "interactive": false
+  },
+  {
+   "id": "bookshelf",
+   "src": "assets/workshop/bookshelf.png",
+   "x": 6,
+   "y": 12,
+   "w": 44,
+   "h": 97,
+   "interactive": true
+  },
+  {
+   "id": "workbench",
+   "src": "assets/workshop/workbench.png",
+   "x": 221,
+   "y": 43,
+   "w": 94,
+   "h": 95,
+   "interactive": true
+  },
+  {
+   "id": "shelf",
+   "src": "assets/workshop/shelf.png",
+   "x": 229,
+   "y": 13,
+   "w": 78,
+   "h": 29,
+   "interactive": true
+  }
+ ],
+ "extras": {
+  "notebookDone": {
+   "src": "assets/workshop/notebookDone.png",
+   "x": 118,
+   "y": 77,
+   "w": 28,
+   "h": 16
+  },
+  "board": {
+   "src": "assets/workshop/board.png",
+   "x": 298,
+   "y": 82,
+   "w": 15,
+   "h": 11
+  },
+  "chips": {
+   "src": "assets/workshop/chips.png",
+   "x": 283,
+   "y": 17,
+   "w": 20,
+   "h": 18
+  },
+  "lights": {
+   "src": "assets/workshop/lights.png",
+   "x": 118,
+   "y": 4,
+   "w": 104,
+   "h": 12
+  },
+  "certificate": {
+   "src": "assets/workshop/certificate.png",
+   "x": 146,
+   "y": 14,
+   "w": 30,
+   "h": 22
+  }
+ },
+ "windowViews": {
+  "day": {
+   "src": "assets/workshop/window_day.png",
+   "x": 61,
+   "y": 13
+  },
+  "dusk": {
+   "src": "assets/workshop/window_dusk.png",
+   "x": 61,
+   "y": 13
+  },
+  "night": {
+   "src": "assets/workshop/window_night.png",
+   "x": 61,
+   "y": 13
+  }
+ },
+ "glows": {
+  "lamp": {
+   "src": "assets/workshop/glow_lamp.png",
+   "x": 157,
+   "y": 55
+  },
+  "crt": {
+   "src": "assets/workshop/glow_crt.png",
+   "x": 129,
+   "y": 41
+  },
+  "bulb": {
+   "src": "assets/workshop/glow_bulb.png",
+   "x": -1,
+   "y": -1
+  },
+  "sun": {
+   "src": "assets/workshop/glow_sun.png",
+   "x": 60,
+   "y": 100
+  }
+ }
+}
