@@ -1,0 +1,182 @@
+{
+ "gates": {
+  "AND_2": {
+   "src": "assets/lab/AND_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "AND_3": {
+   "src": "assets/lab/AND_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "AND_4": {
+   "src": "assets/lab/AND_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "OR_2": {
+   "src": "assets/lab/OR_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "OR_3": {
+   "src": "assets/lab/OR_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "OR_4": {
+   "src": "assets/lab/OR_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "XOR_2": {
+   "src": "assets/lab/XOR_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "XOR_3": {
+   "src": "assets/lab/XOR_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "XOR_4": {
+   "src": "assets/lab/XOR_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "NAND_2": {
+   "src": "assets/lab/NAND_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "NAND_3": {
+   "src": "assets/lab/NAND_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "NAND_4": {
+   "src": "assets/lab/NAND_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "NOR_2": {
+   "src": "assets/lab/NOR_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "NOR_3": {
+   "src": "assets/lab/NOR_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "NOR_4": {
+   "src": "assets/lab/NOR_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "XNOR_2": {
+   "src": "assets/lab/XNOR_2.png",
+   "w": 32,
+   "h": 32
+  },
+  "XNOR_3": {
+   "src": "assets/lab/XNOR_3.png",
+   "w": 32,
+   "h": 32
+  },
+  "XNOR_4": {
+   "src": "assets/lab/XNOR_4.png",
+   "w": 32,
+   "h": 40
+  },
+  "NOT_1": {
+   "src": "assets/lab/NOT_1.png",
+   "w": 32,
+   "h": 32
+  },
+  "INPUT_0": {
+   "src": "assets/lab/INPUT_0.png",
+   "w": 24,
+   "h": 16
+  },
+  "INPUT_1": {
+   "src": "assets/lab/INPUT_1.png",
+   "w": 24,
+   "h": 16
+  },
+  "OUTPUT_0": {
+   "src": "assets/lab/OUTPUT_0.png",
+   "w": 24,
+   "h": 16
+  },
+  "OUTPUT_1": {
+   "src": "assets/lab/OUTPUT_1.png",
+   "w": 24,
+   "h": 16
+  },
+  "CONST0": {
+   "src": "assets/lab/CONST0.png",
+   "w": 24,
+   "h": 16
+  },
+  "CONST1": {
+   "src": "assets/lab/CONST1.png",
+   "w": 24,
+   "h": 16
+  }
+ },
+ "ui": {
+  "panel_paper": "assets/ui/panel_paper.png",
+  "panel_wood": "assets/ui/panel_wood.png",
+  "panel_screen": "assets/ui/panel_screen.png",
+  "btn_cream": "assets/ui/btn_cream.png",
+  "btn_cream_down": "assets/ui/btn_cream_down.png",
+  "btn_amber": "assets/ui/btn_amber.png",
+  "btn_amber_down": "assets/ui/btn_amber_down.png",
+  "btn_teal": "assets/ui/btn_teal.png",
+  "btn_teal_down": "assets/ui/btn_teal_down.png",
+  "paper_tile": "assets/ui/paper_tile.png",
+  "stamp_done": "assets/ui/stamp_done.png",
+  "icon_sound": "assets/ui/icon_sound.png",
+  "icon_sound_light": "assets/ui/icon_sound_light.png",
+  "icon_mute": "assets/ui/icon_mute.png",
+  "icon_mute_light": "assets/ui/icon_mute_light.png",
+  "icon_music": "assets/ui/icon_music.png",
+  "icon_music_light": "assets/ui/icon_music_light.png",
+  "icon_sun": "assets/ui/icon_sun.png",
+  "icon_sun_light": "assets/ui/icon_sun_light.png",
+  "icon_moon": "assets/ui/icon_moon.png",
+  "icon_moon_light": "assets/ui/icon_moon_light.png",
+  "icon_close": "assets/ui/icon_close.png",
+  "icon_close_light": "assets/ui/icon_close_light.png",
+  "icon_back": "assets/ui/icon_back.png",
+  "icon_back_light": "assets/ui/icon_back_light.png",
+  "icon_check": "assets/ui/icon_check.png",
+  "icon_check_light": "assets/ui/icon_check_light.png",
+  "icon_lock": "assets/ui/icon_lock.png",
+  "icon_lock_light": "assets/ui/icon_lock_light.png",
+  "icon_star": "assets/ui/icon_star.png",
+  "icon_star_light": "assets/ui/icon_star_light.png",
+  "icon_motion": "assets/ui/icon_motion.png",
+  "icon_motion_light": "assets/ui/icon_motion_light.png",
+  "icon_still": "assets/ui/icon_still.png",
+  "icon_still_light": "assets/ui/icon_still_light.png",
+  "icon_gear": "assets/ui/icon_gear.png",
+  "icon_gear_light": "assets/ui/icon_gear_light.png",
+  "icon_rain": "assets/ui/icon_rain.png",
+  "icon_rain_light": "assets/ui/icon_rain_light.png",
+  "icon_play": "assets/ui/icon_play.png",
+  "icon_play_light": "assets/ui/icon_play_light.png",
+  "icon_trash": "assets/ui/icon_trash.png",
+  "icon_trash_light": "assets/ui/icon_trash_light.png",
+  "icon_reset": "assets/ui/icon_reset.png",
+  "icon_reset_light": "assets/ui/icon_reset_light.png",
+  "icon_plus": "assets/ui/icon_plus.png",
+  "icon_plus_light": "assets/ui/icon_plus_light.png",
+  "icon_minus": "assets/ui/icon_minus.png",
+  "icon_minus_light": "assets/ui/icon_minus_light.png",
+  "icon_fit": "assets/ui/icon_fit.png",
+  "icon_fit_light": "assets/ui/icon_fit_light.png"
+ }
+}

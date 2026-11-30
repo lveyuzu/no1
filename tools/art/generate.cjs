@@ -7,6 +7,8 @@ const { R } = require("./palette.cjs");
 const { P, stamp } = require("./draw.cjs");
 const room = require("./room.cjs");
 const F = require("./furniture.cjs");
+const G = require("./gates.cjs");
+const U = require("./ui.cjs");
 
 const ROOT = path.resolve(__dirname, "../..");
 const OUT = path.join(ROOT, "public/assets");
@@ -71,6 +73,13 @@ const layout = {
   }).map(([k, b]) => [k, { src: save(b, `workshop/glow_${k}.png`), x: b.ox, y: b.oy }])),
 };
 fs.writeFileSync(path.join(ROOT, "src/workshop/layout.json"), JSON.stringify(layout, null, 1));
+
+// ---------- circuit lab + ui ----------
+const gates = G.all();
+const gateManifest = Object.fromEntries(Object.entries(gates).map(([k, b]) => [k, { src: save(b, `lab/${k}.png`), w: b.w, h: b.h }]));
+const ui = U.all();
+const uiManifest = Object.fromEntries(Object.entries(ui).map(([k, b]) => [k, save(b, `ui/${k}.png`)]));
+fs.writeFileSync(path.join(ROOT, "src/assets.json"), JSON.stringify({ gates: gateManifest, ui: uiManifest }, null, 1));
 
 // ---------- preview ----------
 if (PREVIEW) {
