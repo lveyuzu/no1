@@ -220,8 +220,8 @@
  "glows": {
   "lamp": {
    "src": "assets/workshop/glow_lamp.png",
-   "x": 157,
-   "y": 55
+   "x": 147,
+   "y": 53
   },
   "crt": {
    "src": "assets/workshop/glow_crt.png",

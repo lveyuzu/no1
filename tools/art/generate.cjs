@@ -66,7 +66,7 @@ const layout = {
     return [k, { src: save(b, `workshop/window_${k}.png`), x: b.ox, y: b.oy }];
   })),
   glows: Object.fromEntries(Object.entries({
-    lamp: F.glow(F.LAMP_LIGHT.x, F.LAMP_LIGHT.y + 14, 34, 22, R.amber[5], [0.08, 0.16, 0.24], { below: F.LAMP_LIGHT.y - 2 }),
+    lamp: F.glow(F.LAMP_LIGHT.x, F.LAMP_LIGHT.y + 18, 44, 28, R.amber[5], [0.04, 0.09, 0.15, 0.22]),
     crt: F.glow(F.SCREEN.x + 15, F.SCREEN.y + 9, 30, 22, R.teal[6], [0.05, 0.1]),
     bulb: F.glow(3, 3, 3.5, 3.5, R.amber[5], [0.25, 0.5]),
     sun: F.sunPatch(),
