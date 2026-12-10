@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import { setAmbience, setMusic, setSfxVolume, sfx, unlockAudio } from "./audio/sound";
 import { currentMission, missionById } from "./missions/missions";
+import { Library } from "./screens/Library";
+import { Notebook } from "./screens/Notebook";
+import { PartsShelf } from "./screens/PartsShelf";
+import { Terminal } from "./screens/Terminal";
 import { useGame } from "./state/store";
 import { Hud } from "./ui/Hud";
 import { Button, Icon } from "./ui/Pixel";
@@ -82,6 +86,10 @@ export function App() {
               <Button icon="close" title="Dismiss" onClick={() => { sfx.close(); clearCelebrate(); }} />
             </div>
           )}
+          {overlay === "notebook" && <Notebook />}
+          {overlay === "library" && <Library />}
+          {overlay === "shelf" && <PartsShelf />}
+          {overlay === "terminal" && <Terminal />}
         </div>
       ) : (
         <div className="loading">The Circuit Lab is being set up…</div>
