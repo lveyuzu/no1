@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { setAmbience, setMusic, setSfxVolume, sfx, unlockAudio } from "./audio/sound";
+import { CircuitLab } from "./lab/CircuitLab";
 import { currentMission, missionById } from "./missions/missions";
 import { Library } from "./screens/Library";
 import { Notebook } from "./screens/Notebook";
@@ -92,7 +93,7 @@ export function App() {
           {overlay === "terminal" && <Terminal />}
         </div>
       ) : (
-        <div className="loading">The Circuit Lab is being set up…</div>
+        <CircuitLab onExit={(fn) => transition(fn)} />
       )}
       <div className={`fade ${fade ? "is-on" : ""}`} aria-hidden="true" />
     </div>
