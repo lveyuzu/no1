@@ -111,6 +111,7 @@ export function CircuitLab({ onExit }: { onExit: (fn: () => void) => void }) {
       setCircuit(removeWire(circuit, selection.id));
       sfx.remove();
       setSelection(null);
+      say("Wire cut.");
       return;
     }
     const c = circuit.components.find((k) => k.id === selection.id);
@@ -122,6 +123,7 @@ export function CircuitLab({ onExit }: { onExit: (fn: () => void) => void }) {
     setCircuit(removeComponent(circuit, selection.id));
     sfx.remove();
     setSelection(null);
+    say(`${c ? partInfo(c.kind).name : "Part"} removed.`);
   };
 
   // keyboard shortcuts

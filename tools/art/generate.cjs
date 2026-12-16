@@ -81,6 +81,31 @@ const ui = U.all();
 const uiManifest = Object.fromEntries(Object.entries(ui).map(([k, b]) => [k, save(b, `ui/${k}.png`)]));
 fs.writeFileSync(path.join(ROOT, "src/assets.json"), JSON.stringify({ gates: gateManifest, ui: uiManifest }, null, 1));
 
+// ---------- favicon: a tiny CRT ----------
+{
+  const { glyph } = require("./draw.cjs");
+  const f = new P.Buf(16, 16);
+  glyph(f, 0, 0, [
+    "................",
+    "..############..",
+    ".#aaaaaaaaaaaab#",
+    ".#acccccccccccb#",
+    ".#acdddddddddcb#",
+    ".#acdeedddddcbb#",
+    ".#acdddeddddcbb#",
+    ".#acdeedddddcbb#",
+    ".#acddddffddcbb#",
+    ".#acccccccccccb#",
+    ".#abbbbbbbbbgbb#",
+    "..############..",
+    ".....#aaaa#.....",
+    "....########....",
+    "................",
+    "................",
+  ], { "#": R.wood[0], a: R.cream[5], b: R.cream[2], c: R.cream[1], d: R.char[1], e: R.teal[6], f: R.amber[4], g: R.teal[5] });
+  P.save(f, path.join(ROOT, "public/favicon.png"));
+}
+
 // ---------- preview ----------
 if (PREVIEW) {
   fs.mkdirSync(path.join(__dirname, "preview"), { recursive: true });

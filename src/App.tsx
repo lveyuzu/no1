@@ -70,6 +70,12 @@ export function App() {
   };
 
   const won = missionById(celebrate);
+  // the reward note fades on its own after a while
+  useEffect(() => {
+    if (!celebrate || screen !== "workshop") return;
+    const t = window.setTimeout(clearCelebrate, 12000);
+    return () => window.clearTimeout(t);
+  }, [celebrate, screen, clearCelebrate]);
 
   return (
     <div className="app">

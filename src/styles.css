@@ -314,7 +314,8 @@ kbd { font-family: var(--mono); font-size: 16px; padding: 0 4px; background: var
 .reduced-motion .stamp { animation: none; }
 
 /* library */
-.library { display: grid; grid-template-columns: auto minmax(380px, 560px); gap: 0; max-height: 92vh; }
+.library { display: grid; grid-template-columns: auto minmax(380px, 560px); gap: 0; max-height: 92vh; align-items: end; }
+.library-book { max-height: 92vh; }
 .library-shelf {
   display: flex;
   align-items: flex-end;
@@ -412,7 +413,7 @@ kbd { font-family: var(--mono); font-size: 16px; padding: 0 4px; background: var
 .term-line { white-space: pre-wrap; }
 .term-input { display: flex; gap: 8px; }
 .term-input input { flex: 1; background: none; border: 0; outline: 0; color: var(--amber-pale); font: inherit; caret-color: var(--amber-light); text-shadow: inherit; }
-.terminal-foot { display: flex; align-items: center; gap: 8px; padding: 8px 4px 0; color: var(--ink-soft); font-size: 14px; justify-content: flex-end; }
+.terminal-foot { display: flex; align-items: center; gap: 8px; padding: 8px 4px 0; color: #82a59a; font-size: 14px; justify-content: flex-end; }
 .terminal-foot .led { margin-right: auto; }
 .led { display: inline-block; width: 8px; height: 8px; background: var(--teal); box-shadow: 0 0 0 var(--ui) #1c1719; flex: none; }
 .led-ok { background: #82a59a; }
@@ -423,7 +424,7 @@ kbd { font-family: var(--mono); font-size: 16px; padding: 0 4px; background: var
   position: fixed;
   inset: 0;
   display: grid;
-  grid-template-columns: 172px 1fr 300px;
+  grid-template-columns: clamp(176px, 12.5vw, 240px) 1fr clamp(290px, 21vw, 380px);
   grid-template-rows: auto 1fr;
   gap: 6px;
   padding: 6px;
@@ -527,6 +528,7 @@ kbd { font-family: var(--mono); font-size: 16px; padding: 0 4px; background: var
 .lab-right { display: flex; flex-direction: column; gap: 6px; overflow-y: auto; min-height: 0; }
 .lab-right > .px-panel { position: relative; }
 .mission-card h3 { font-size: 20px; }
+.mission-card .checklist { padding-right: 52px; }
 .mission-card .checklist li { line-height: 1.4; margin: 2px 0; }
 .problem { color: var(--brick); margin-top: 6px; }
 .hint { background: rgba(217, 166, 90, 0.3); padding: 4px 6px; margin-top: 4px; }
@@ -561,6 +563,5 @@ kbd { font-family: var(--mono); font-size: 16px; padding: 0 4px; background: var
 .complete .page-actions { justify-content: center; }
 
 @media (max-width: 1100px) {
-  .lab { grid-template-columns: 150px 1fr 260px; }
   .notebook { grid-template-columns: 240px calc(6 * var(--ui)) 380px; }
 }
