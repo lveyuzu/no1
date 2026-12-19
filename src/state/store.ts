@@ -1,10 +1,11 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { Circuit, ComponentKind } from "../engine";
+import type { TimeOfDay } from "./time";
 
 export type Screen = "workshop" | "lab";
 export type Overlay = null | "notebook" | "library" | "shelf" | "terminal";
-export type TimeOfDay = "auto" | "day" | "dusk" | "night";
+export { resolveTime, type TimeOfDay } from "./time";
 
 export interface Settings {
   sfxVolume: number; // 0..1
@@ -30,7 +31,10 @@ export interface Progress {
 /** Parts available from the very start. */
 export const STARTING_PARTS: ComponentKind[] = ["INPUT", "OUTPUT"];
 
-const defaultSettings: Settings = { sfxVolume: 0.6, music: false, ambience: true, reducedMotion: false, time: "auto", rain: true };
+/** Follows the operating system's "reduce motion" preference on first launch. */
+const prefersReducedMotion = () => typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+
+const defaultSettings: Settings = { sfxVolume: 0.6, music: false, ambience: true, reducedMotion: prefersReducedMotion(), time: "auto", rain: true };
 const defaultProgress = (): Progress => ({ completed: [], unlocked: [...STARTING_PARTS], fresh: [], circuits: {}, notebookOpened: false, toggles: {} });
 
 interface GameState {
@@ -109,12 +113,3 @@ export const useGame = create<GameState>()(
     },
   ),
 );
-
-/** Resolves "auto" to the player's local time. */
-export function resolveTime(t: TimeOfDay, now = new Date()): Exclude<TimeOfDay, "auto"> {
-  if (t !== "auto") return t;
-  const h = now.getHours();
-  if (h >= 7 && h < 17) return "day";
-  if (h >= 17 && h < 20) return "dusk";
-  return "night";
-}
