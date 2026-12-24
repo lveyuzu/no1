@@ -1,4 +1,4 @@
-# KernelCraft
+# Kraft
 
 A cozy pixel-art computer engineering game. You've just set up a small workshop in your room: an old CRT computer, a wooden desk, a workbench and a notebook with your first challenges. Learn how computers work by building real digital logic circuits.
 
